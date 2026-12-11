@@ -33,6 +33,57 @@ section {
   margin-bottom: 18px;
 }
 
+@media (max-width: 959px) {
+  body {
+    padding: 28px 20px 16px;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .container {
+    width: auto;
+    max-width: 580px;
+  }
+
+  .container .row {
+    margin-left: 0;
+  }
+
+  .container .row > .span6,
+  .container .row > .span10 {
+    float: none;
+    width: auto;
+    margin-left: 0;
+  }
+
+  .logo {
+    margin-bottom: 20px;
+  }
+
+  .logo img {
+    width: 150px;
+  }
+
+  .container img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+
+  p {
+    margin-bottom: 12px;
+  }
+
+  section {
+    margin-bottom: 24px;
+  }
+}
+
 /* line 32 */
 .email {
   unicode-bidi: bidi-override;
